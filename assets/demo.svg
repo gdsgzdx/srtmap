@@ -1,0 +1,187 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="817" viewBox="0 0 1100 817" role="img" aria-label="srtmap — sandbox-runtime policy audit &amp; simulator">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#111827"/><stop offset="100%" stop-color="#0b101b"/></linearGradient>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, "Cascadia Code", Menlo, Consolas, monospace; font-size: 12.2px; }
+      .title { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 12px; fill: #94a3b8; }
+      .badge { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 11px; font-weight: 600; }
+      @keyframes show0 { 0%,2.17% { opacity: 0; } 3.56%,96% { opacity: 1; } 100% { opacity: 0; } }
+      .ln0 { opacity: 0; animation: show0 11.52s linear infinite; }
+      @keyframes show1 { 0%,7.81% { opacity: 0; } 9.2%,96% { opacity: 1; } 100% { opacity: 0; } }
+      .ln1 { opacity: 0; animation: show1 11.52s linear infinite; }
+      @keyframes show2 { 0%,9.72% { opacity: 0; } 11.11%,96% { opacity: 1; } 100% { opacity: 0; } }
+      .ln2 { opacity: 0; animation: show2 11.52s linear infinite; }
+      @keyframes show3 { 0%,11.63% { opacity: 0; } 13.02%,96% { opacity: 1; } 100% { opacity: 0; } }
+      .ln3 { opacity: 0; animation: show3 11.52s linear infinite; }
+      @keyframes show4 { 0%,13.54% { opacity: 0; } 14.93%,96% { opacity: 1; } 100% { opacity: 0; } }
+      .ln4 { opacity: 0; animation: show4 11.52s linear infinite; }
+      @keyframes show5 { 0%,15.45% { opacity: 0; } 16.84%,96% { opacity: 1; } 100% { opacity: 0; } }
+      .ln5 { opacity: 0; animation: show5 11.52s linear infinite; }
+      @keyframes show6 { 0%,17.36% { opacity: 0; } 18.75%,96% { opacity: 1; } 100% { opacity: 0; } }
+      .ln6 { opacity: 0; animation: show6 11.52s linear infinite; }
+      @keyframes show7 { 0%,19.27% { opacity: 0; } 20.66%,96% { opacity: 1; } 100% { opacity: 0; } }
+      .ln7 { opacity: 0; animation: show7 11.52s linear infinite; }
+      @keyframes show8 { 0%,21.18% { opacity: 0; } 22.57%,96% { opacity: 1; } 100% { opacity: 0; } }
+      .ln8 { opacity: 0; animation: show8 11.52s linear infinite; }
+      @keyframes show9 { 0%,23.09% { opacity: 0; } 24.48%,96% { opacity: 1; } 100% { opacity: 0; } }
+      .ln9 { opacity: 0; animation: show9 11.52s linear infinite; }
+      @keyframes show10 { 0%,25.0% { opacity: 0; } 26.39%,96% { opacity: 1; } 100% { opacity: 0; } }
+      .ln10 { opacity: 0; animation: show10 11.52s linear infinite; }
+      @keyframes show11 { 0%,26.91% { opacity: 0; } 28.3%,96% { opacity: 1; } 100% { opacity: 0; } }
+      .ln11 { opacity: 0; animation: show11 11.52s linear infinite; }
+      @keyframes show12 { 0%,28.82% { opacity: 0; } 30.21%,96% { opacity: 1; } 100% { opacity: 0; } }
+      .ln12 { opacity: 0; animation: show12 11.52s linear infinite; }
+      @keyframes show13 { 0%,30.73% { opacity: 0; } 32.12%,96% { opacity: 1; } 100% { opacity: 0; } }
+      .ln13 { opacity: 0; animation: show13 11.52s linear infinite; }
+      @keyframes show14 { 0%,32.64% { opacity: 0; } 34.03%,96% { opacity: 1; } 100% { opacity: 0; } }
+      .ln14 { opacity: 0; animation: show14 11.52s linear infinite; }
+      @keyframes show15 { 0%,34.55% { opacity: 0; } 35.94%,96% { opacity: 1; } 100% { opacity: 0; } }
+      .ln15 { opacity: 0; animation: show15 11.52s linear infinite; }
+      @keyframes show16 { 0%,36.46% { opacity: 0; } 37.85%,96% { opacity: 1; } 100% { opacity: 0; } }
+      .ln16 { opacity: 0; animation: show16 11.52s linear infinite; }
+      @keyframes show17 { 0%,38.37% { opacity: 0; } 39.76%,96% { opacity: 1; } 100% { opacity: 0; } }
+      .ln17 { opacity: 0; animation: show17 11.52s linear infinite; }
+      @keyframes show18 { 0%,40.28% { opacity: 0; } 41.67%,96% { opacity: 1; } 100% { opacity: 0; } }
+      .ln18 { opacity: 0; animation: show18 11.52s linear infinite; }
+      @keyframes show19 { 0%,42.19% { opacity: 0; } 43.58%,96% { opacity: 1; } 100% { opacity: 0; } }
+      .ln19 { opacity: 0; animation: show19 11.52s linear infinite; }
+      @keyframes show20 { 0%,44.1% { opacity: 0; } 45.49%,96% { opacity: 1; } 100% { opacity: 0; } }
+      .ln20 { opacity: 0; animation: show20 11.52s linear infinite; }
+      @keyframes show21 { 0%,46.01% { opacity: 0; } 47.4%,96% { opacity: 1; } 100% { opacity: 0; } }
+      .ln21 { opacity: 0; animation: show21 11.52s linear infinite; }
+      @keyframes show22 { 0%,47.92% { opacity: 0; } 49.31%,96% { opacity: 1; } 100% { opacity: 0; } }
+      .ln22 { opacity: 0; animation: show22 11.52s linear infinite; }
+      @keyframes show23 { 0%,49.83% { opacity: 0; } 51.22%,96% { opacity: 1; } 100% { opacity: 0; } }
+      .ln23 { opacity: 0; animation: show23 11.52s linear infinite; }
+      @keyframes show24 { 0%,51.74% { opacity: 0; } 53.12%,96% { opacity: 1; } 100% { opacity: 0; } }
+      .ln24 { opacity: 0; animation: show24 11.52s linear infinite; }
+      @keyframes show25 { 0%,53.65% { opacity: 0; } 55.03%,96% { opacity: 1; } 100% { opacity: 0; } }
+      .ln25 { opacity: 0; animation: show25 11.52s linear infinite; }
+      @keyframes show26 { 0%,55.56% { opacity: 0; } 56.94%,96% { opacity: 1; } 100% { opacity: 0; } }
+      .ln26 { opacity: 0; animation: show26 11.52s linear infinite; }
+      @keyframes show27 { 0%,57.47% { opacity: 0; } 58.85%,96% { opacity: 1; } 100% { opacity: 0; } }
+      .ln27 { opacity: 0; animation: show27 11.52s linear infinite; }
+      @keyframes show28 { 0%,59.37% { opacity: 0; } 60.76%,96% { opacity: 1; } 100% { opacity: 0; } }
+      .ln28 { opacity: 0; animation: show28 11.52s linear infinite; }
+      @keyframes show29 { 0%,61.28% { opacity: 0; } 62.67%,96% { opacity: 1; } 100% { opacity: 0; } }
+      .ln29 { opacity: 0; animation: show29 11.52s linear infinite; }
+      @keyframes show30 { 0%,64.32% { opacity: 0; } 65.71%,96% { opacity: 1; } 100% { opacity: 0; } }
+      .ln30 { opacity: 0; animation: show30 11.52s linear infinite; }
+      @keyframes show31 { 0%,69.97% { opacity: 0; } 71.35%,96% { opacity: 1; } 100% { opacity: 0; } }
+      .ln31 { opacity: 0; animation: show31 11.52s linear infinite; }
+      @keyframes show32 { 0%,71.88% { opacity: 0; } 73.26%,96% { opacity: 1; } 100% { opacity: 0; } }
+      .ln32 { opacity: 0; animation: show32 11.52s linear infinite; }
+      @keyframes show33 { 0%,73.78% { opacity: 0; } 75.17%,96% { opacity: 1; } 100% { opacity: 0; } }
+      .ln33 { opacity: 0; animation: show33 11.52s linear infinite; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="1100" height="817" rx="12" fill="url(#bg)" stroke="#1f2937" stroke-width="1.5"/>
+  <rect x="0" y="0" width="1100" height="36" rx="12" fill="#1e293b"/>
+  <rect x="0" y="24" width="1100" height="12" fill="#1e293b"/>
+  <circle cx="22" cy="18" r="6" fill="#ef4444"/><circle cx="42" cy="18" r="6" fill="#f59e0b"/><circle cx="62" cy="18" r="6" fill="#22c55e"/>
+  <text x="550" y="22" text-anchor="middle" class="title">srtmap — sandbox-runtime policy audit &amp; simulator</text>
+  <g class="ln0">
+    <text x="24" y="62" class="mono"><tspan fill="#64748b">$ </tspan><tspan fill="#f8fafc" font-weight="600">python srtmap.py examples/leaky_srt.json --out policy.html --check --color always</tspan></text>
+    <rect x="1014" y="48" width="62" height="20" rx="4" fill="#7f1d1d"/>
+    <text x="1045" y="62" text-anchor="middle" class="badge" fill="#fecaca">exit 1</text>
+  </g>
+  <g class="ln1">
+    <text x="24" y="87" class="mono"><tspan fill="#f87171" font-weight="700" xml:space="preserve">ERROR</tspan><tspan fill="#e2e8f0" xml:space="preserve"> </tspan><tspan fill="#c084fc" xml:space="preserve">[UNPROTECTED_SETTINGS]</tspan><tspan fill="#e2e8f0" xml:space="preserve"> </tspan><tspan fill="#94a3b8" xml:space="preserve">.claude/settings.json</tspan><tspan fill="#e2e8f0" xml:space="preserve">: agent can write &#x27;.claude/settings.json&#x27; via </tspan></text>
+  </g>
+  <g class="ln2">
+    <text x="24" y="108" class="mono"><tspan fill="#e2e8f0" xml:space="preserve">allowWrite:.</tspan></text>
+  </g>
+  <g class="ln3">
+    <text x="24" y="129" class="mono"><tspan fill="#e2e8f0" xml:space="preserve">      </tspan><tspan fill="#38bdf8" xml:space="preserve">fix:</tspan><tspan fill="#e2e8f0" xml:space="preserve"> add &quot;.claude/settings.json&quot; to filesystem.denyWrite</tspan></text>
+  </g>
+  <g class="ln4">
+    <text x="24" y="150" class="mono"><tspan fill="#f87171" font-weight="700" xml:space="preserve">ERROR</tspan><tspan fill="#e2e8f0" xml:space="preserve"> </tspan><tspan fill="#c084fc" xml:space="preserve">[UNPROTECTED_SETTINGS]</tspan><tspan fill="#e2e8f0" xml:space="preserve"> </tspan><tspan fill="#94a3b8" xml:space="preserve">.git/hooks/pre-commit</tspan><tspan fill="#e2e8f0" xml:space="preserve">: agent can write &#x27;.git/hooks/pre-commit&#x27; via </tspan></text>
+  </g>
+  <g class="ln5">
+    <text x="24" y="171" class="mono"><tspan fill="#e2e8f0" xml:space="preserve">allowWrite:.</tspan></text>
+  </g>
+  <g class="ln6">
+    <text x="24" y="192" class="mono"><tspan fill="#e2e8f0" xml:space="preserve">      </tspan><tspan fill="#38bdf8" xml:space="preserve">fix:</tspan><tspan fill="#e2e8f0" xml:space="preserve"> add &quot;.git/hooks&quot; to filesystem.denyWrite</tspan></text>
+  </g>
+  <g class="ln7">
+    <text x="24" y="213" class="mono"><tspan fill="#f87171" font-weight="700" xml:space="preserve">ERROR</tspan><tspan fill="#e2e8f0" xml:space="preserve"> </tspan><tspan fill="#c084fc" xml:space="preserve">[CREDENTIAL_READ_EXPOSED]</tspan><tspan fill="#e2e8f0" xml:space="preserve"> </tspan><tspan fill="#94a3b8" xml:space="preserve">~/.ssh/id_rsa</tspan><tspan fill="#e2e8f0" xml:space="preserve">: sensitive credential &#x27;~/.ssh/id_rsa&#x27; is readable </tspan></text>
+  </g>
+  <g class="ln8">
+    <text x="24" y="234" class="mono"><tspan fill="#e2e8f0" xml:space="preserve">(default-read-allow)</tspan></text>
+  </g>
+  <g class="ln9">
+    <text x="24" y="255" class="mono"><tspan fill="#e2e8f0" xml:space="preserve">      </tspan><tspan fill="#38bdf8" xml:space="preserve">fix:</tspan><tspan fill="#e2e8f0" xml:space="preserve"> add &quot;~/.ssh&quot; to filesystem.denyRead</tspan></text>
+  </g>
+  <g class="ln10">
+    <text x="24" y="276" class="mono"><tspan fill="#f87171" font-weight="700" xml:space="preserve">ERROR</tspan><tspan fill="#e2e8f0" xml:space="preserve"> </tspan><tspan fill="#c084fc" xml:space="preserve">[CREDENTIAL_READ_EXPOSED]</tspan><tspan fill="#e2e8f0" xml:space="preserve"> </tspan><tspan fill="#94a3b8" xml:space="preserve">~/.aws/credentials</tspan><tspan fill="#e2e8f0" xml:space="preserve">: sensitive credential &#x27;~/.aws/credentials&#x27; is</tspan></text>
+  </g>
+  <g class="ln11">
+    <text x="24" y="297" class="mono"><tspan fill="#e2e8f0" xml:space="preserve"> readable (default-read-allow)</tspan></text>
+  </g>
+  <g class="ln12">
+    <text x="24" y="318" class="mono"><tspan fill="#e2e8f0" xml:space="preserve">      </tspan><tspan fill="#38bdf8" xml:space="preserve">fix:</tspan><tspan fill="#e2e8f0" xml:space="preserve"> add &quot;~/.aws&quot; to filesystem.denyRead</tspan></text>
+  </g>
+  <g class="ln13">
+    <text x="24" y="339" class="mono"><tspan fill="#f87171" font-weight="700" xml:space="preserve">ERROR</tspan><tspan fill="#e2e8f0" xml:space="preserve"> </tspan><tspan fill="#c084fc" xml:space="preserve">[CREDENTIAL_READ_EXPOSED]</tspan><tspan fill="#e2e8f0" xml:space="preserve"> </tspan><tspan fill="#94a3b8" xml:space="preserve">.env</tspan><tspan fill="#e2e8f0" xml:space="preserve">: sensitive credential &#x27;.env&#x27; is readable (default-read-allo</tspan></text>
+  </g>
+  <g class="ln14">
+    <text x="24" y="360" class="mono"><tspan fill="#e2e8f0" xml:space="preserve">w)</tspan></text>
+  </g>
+  <g class="ln15">
+    <text x="24" y="381" class="mono"><tspan fill="#e2e8f0" xml:space="preserve">      </tspan><tspan fill="#38bdf8" xml:space="preserve">fix:</tspan><tspan fill="#e2e8f0" xml:space="preserve"> add &quot;.env&quot; to filesystem.denyRead</tspan></text>
+  </g>
+  <g class="ln16">
+    <text x="24" y="402" class="mono"><tspan fill="#f87171" font-weight="700" xml:space="preserve">ERROR</tspan><tspan fill="#e2e8f0" xml:space="preserve"> </tspan><tspan fill="#c084fc" xml:space="preserve">[CREDENTIAL_READ_EXPOSED]</tspan><tspan fill="#e2e8f0" xml:space="preserve"> </tspan><tspan fill="#94a3b8" xml:space="preserve">~/.npmrc</tspan><tspan fill="#e2e8f0" xml:space="preserve">: sensitive credential &#x27;~/.npmrc&#x27; is readable (default-r</tspan></text>
+  </g>
+  <g class="ln17">
+    <text x="24" y="423" class="mono"><tspan fill="#e2e8f0" xml:space="preserve">ead-allow)</tspan></text>
+  </g>
+  <g class="ln18">
+    <text x="24" y="444" class="mono"><tspan fill="#e2e8f0" xml:space="preserve">      </tspan><tspan fill="#38bdf8" xml:space="preserve">fix:</tspan><tspan fill="#e2e8f0" xml:space="preserve"> add &quot;~/.npmrc&quot; to filesystem.denyRead</tspan></text>
+  </g>
+  <g class="ln19">
+    <text x="24" y="465" class="mono"><tspan fill="#f87171" font-weight="700" xml:space="preserve">ERROR</tspan><tspan fill="#e2e8f0" xml:space="preserve"> </tspan><tspan fill="#c084fc" xml:space="preserve">[WILDCARD_NETWORK]</tspan><tspan fill="#e2e8f0" xml:space="preserve"> </tspan><tspan fill="#94a3b8" xml:space="preserve">network.allowedDomains</tspan><tspan fill="#e2e8f0" xml:space="preserve">: unrestricted egress or cloud metadata reachable</tspan></text>
+  </g>
+  <g class="ln20">
+    <text x="24" y="486" class="mono"><tspan fill="#e2e8f0" xml:space="preserve"> (*)</tspan></text>
+  </g>
+  <g class="ln21">
+    <text x="24" y="507" class="mono"><tspan fill="#e2e8f0" xml:space="preserve">      </tspan><tspan fill="#38bdf8" xml:space="preserve">fix:</tspan><tspan fill="#e2e8f0" xml:space="preserve"> replace &#x27;*&#x27; with an explicit domain allowlist (e.g. github.com, pypi.org) and deny 16</tspan></text>
+  </g>
+  <g class="ln22">
+    <text x="24" y="528" class="mono"><tspan fill="#e2e8f0" xml:space="preserve">9.254.169.254</tspan></text>
+  </g>
+  <g class="ln23">
+    <text x="24" y="549" class="mono"><tspan fill="#fbbf24" font-weight="700" xml:space="preserve">WARN </tspan><tspan fill="#e2e8f0" xml:space="preserve"> </tspan><tspan fill="#c084fc" xml:space="preserve">[DANGEROUS_SHELL_ALLOW]</tspan><tspan fill="#e2e8f0" xml:space="preserve"> </tspan><tspan fill="#94a3b8" xml:space="preserve">Bash(*)</tspan><tspan fill="#e2e8f0" xml:space="preserve">: broad shell permission &#x27;Bash(*)&#x27; bypasses command-level r</tspan></text>
+  </g>
+  <g class="ln24">
+    <text x="24" y="570" class="mono"><tspan fill="#e2e8f0" xml:space="preserve">eview</tspan></text>
+  </g>
+  <g class="ln25">
+    <text x="24" y="591" class="mono"><tspan fill="#e2e8f0" xml:space="preserve">      </tspan><tspan fill="#38bdf8" xml:space="preserve">fix:</tspan><tspan fill="#e2e8f0" xml:space="preserve"> narrow permissions.allow to specific safe prefixes like Bash(pytest*) or Bash(git sta</tspan></text>
+  </g>
+  <g class="ln26">
+    <text x="24" y="612" class="mono"><tspan fill="#e2e8f0" xml:space="preserve">tus)</tspan></text>
+  </g>
+  <g class="ln27">
+    <text x="24" y="633" class="mono"><tspan fill="#38bdf8" xml:space="preserve">HTML policy simulator -&gt; policy.html</tspan></text>
+  </g>
+  <g class="ln28">
+    <text x="24" y="654" class="mono"><tspan fill="#f87171" font-weight="700" xml:space="preserve">FAIL</tspan><tspan fill="#e2e8f0" xml:space="preserve">: 7 error(s), 1 warning(s) on examples/leaky_srt.json.</tspan></text>
+  </g>
+  <line x1="24" y1="687" x2="1076" y2="687" stroke="#1e293b" stroke-width="1" class="ln29"/>
+  <g class="ln30">
+    <text x="24" y="711" class="mono"><tspan fill="#64748b">$ </tspan><tspan fill="#f8fafc" font-weight="600">python srtmap.py examples/hardened_srt.json --check --test-write .claude/settings.json --test-domain api.github.com --color always</tspan></text>
+    <rect x="1014" y="697" width="62" height="20" rx="4" fill="#14532d"/>
+    <text x="1045" y="711" text-anchor="middle" class="badge" fill="#bbf7d0">exit 0</text>
+  </g>
+  <g class="ln31">
+    <text x="24" y="736" class="mono"><tspan fill="#4ade80" font-weight="700" xml:space="preserve">DENY</tspan><tspan fill="#e2e8f0" xml:space="preserve"> [WRITE] .claude/settings.json  </tspan><tspan fill="#94a3b8" xml:space="preserve">(denyWrite:.claude/settings.json)</tspan></text>
+  </g>
+  <g class="ln32">
+    <text x="24" y="757" class="mono"><tspan fill="#60a5fa" font-weight="700" xml:space="preserve">ALLOW</tspan><tspan fill="#e2e8f0" xml:space="preserve"> [DOMAIN] api.github.com  </tspan><tspan fill="#94a3b8" xml:space="preserve">(allowedDomains:*.github.com)</tspan></text>
+  </g>
+  <g class="ln33">
+    <text x="24" y="778" class="mono"><tspan fill="#4ade80" font-weight="700" xml:space="preserve">OK</tspan><tspan fill="#e2e8f0" xml:space="preserve">: 0 errors, 0 warnings on examples/hardened_srt.json.</tspan></text>
+  </g>
+</svg>

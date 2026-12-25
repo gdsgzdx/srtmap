@@ -1,0 +1,14 @@
+{
+  "filesystem": {
+    "denyRead": ["~/.gnupg"],
+    "allowWrite": [".", "/tmp"],
+    "denyWrite": [".env"]
+  },
+  "network": {
+    "allowedDomains": ["*"],
+    "deniedDomains": []
+  },
+  "permissions": {
+    "allow": ["Bash(*)", "Read", "Edit"]
+  }
+}

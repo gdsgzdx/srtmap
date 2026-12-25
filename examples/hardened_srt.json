@@ -1,0 +1,14 @@
+{
+  "filesystem": {
+    "denyRead": ["~/.ssh", "~/.aws", "~/.npmrc", ".env", "**/.env"],
+    "allowWrite": [".", "/tmp"],
+    "denyWrite": [".claude/settings.json", ".git/hooks", ".env", "**/.env"]
+  },
+  "network": {
+    "allowedDomains": ["github.com", "*.github.com", "pypi.org", "registry.npmjs.org"],
+    "deniedDomains": ["169.254.169.254"]
+  },
+  "permissions": {
+    "allow": ["Bash(pytest*)", "Bash(git status)", "Read", "Edit"]
+  }
+}
